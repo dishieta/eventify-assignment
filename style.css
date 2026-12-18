@@ -146,6 +146,7 @@ section {
 .explore-btn:hover,
 .host-btn:hover,
 .event-btn:hover,
+.register-btn,
 .organizer-btn:hover,
 .subscribe-btn:hover {
     transform: translateY(-2px);
